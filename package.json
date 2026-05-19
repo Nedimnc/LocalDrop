@@ -1,0 +1,16 @@
+{
+  "name": "localdrop",
+  "private": true,
+  "workspaces": [
+    "server",
+    "web",
+    "mobile",
+    "shared"
+  ],
+  "scripts": {
+    "dev:server": "npm run dev -w server",
+    "dev:web": "npm run dev -w web",
+    "dev:mobile": "npm run start -w mobile",
+    "build": "npm run build -w shared && npm run build -w web && npm run build -w server"
+  }
+}

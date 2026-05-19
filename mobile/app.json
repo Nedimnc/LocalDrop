@@ -1,0 +1,31 @@
+{
+  "expo": {
+    "name": "LocalDrop",
+    "slug": "localdrop",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "localdrop",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.localdrop.app",
+      "infoPlist": {
+        "NSCameraUsageDescription": "Scan the LocalDrop QR code on your computer to pair.",
+        "NSMicrophoneUsageDescription": "Not used; required by camera module."
+      }
+    },
+    "android": {
+      "package": "com.localdrop.app",
+      "permissions": ["CAMERA"]
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow LocalDrop to scan the pairing QR code on your PC."
+        }
+      ]
+    ]
+  }
+}
